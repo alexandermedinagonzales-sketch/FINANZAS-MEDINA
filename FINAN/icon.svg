@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#101014"/>
+  <circle cx="256" cy="256" r="180" fill="#1f1f26" stroke="#22c55e" stroke-width="14"/>
+  <text x="256" y="232" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="96" font-weight="bold">S/</text>
+  <text x="256" y="316" text-anchor="middle" fill="#a7f3d0" font-family="Arial, sans-serif" font-size="34" font-weight="bold" letter-spacing="3">MEDINA</text>
+</svg>
